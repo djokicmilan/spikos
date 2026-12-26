@@ -14,7 +14,7 @@ npm run dev
 
 The root `.github/workflows/pages.yml` workflow installs locked dependencies, checks import validation and builds on pull requests and pushes to `main`. Pushes to `main` deploy the successful build to GitHub Pages. It can also be run manually on `main` from the Actions tab. No custom secrets are required.
 
-One-time setup: in the GitHub repository's Settings → Pages → Build and deployment, select **GitHub Actions** as the source. Commit and push the project, including `frontend/package-lock.json` and both files in `frontend/public`.
+One-time setup: in the GitHub repository's Settings → Pages → Build and deployment, select **GitHub Actions** as the source. Commit and push the project, including `package-lock.json` and both files in `public`.
 
 The deployed prototype URL is https://djokicmilan.github.io/spikos/ after the first successful deployment. Vite's `/spikos/` base also keeps JavaScript assets and Excel download links under the repository path. Local development uses http://localhost:5173/spikos/.
 
