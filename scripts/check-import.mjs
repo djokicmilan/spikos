@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import { stripTypeScriptTypes } from 'node:module';
+const schema = JSON.parse(await fs.readFile(new URL('../src/schema.json', import.meta.url), 'utf8'));
+const source = (await fs.readFile(new URL('../src/import.ts', import.meta.url), 'utf8')).replace("import schema from './schema.json';", `const schema = ${JSON.stringify(schema)};`);
+const compiled = stripTypeScriptTypes(source);
+const { validate, unzip } = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`);
+for (const key of ['B', 'C', 'D', 'I', 'J', 'K', 'L']) assert.ok(validate(key, ''));
+assert.equal(validate('L', '0101990710000'), '');
+for (const value of ['12345', '12345678901234', 'abcdefghijklm', '1e12']) assert.ok(validate('L', value));
+assert.equal(validate('I', 'ana@example.com'), '');
+for (const value of ['ana.example.com', 'ana@', 'ana @example.com']) assert.ok(validate('I', value));
+assert.equal(validate('AE', ''), '');
+assert.ok(validate('AE', 'invalid'));
+assert.equal(validate('C', '123456789'), '');
+assert.ok(validate('C', '1234'));
+assert.equal(validate('D', '12345678'), '');
+assert.ok(validate('D', '123'));
+assert.equal(validate('V', '0'), '');
+assert.ok(validate('V', '-2'));
+assert.ok(validate('V', '2.5'));
+assert.equal(validate('P', '31'), '');
+assert.ok(validate('P', '32'));
+assert.equal(validate('Q', '12'), '');
+assert.ok(validate('Q', '0'));
+assert.equal(validate('AJ', '100'), '');
+assert.equal(validate('AJ', '12,5'), '');
+assert.ok(validate('AJ', '101'));
+for (const name of ['Osnovna_tabela-GDPR.xlsx', 'Primer_podataka.xlsx']) {
+  const bytes = await fs.readFile(new URL(`../public/${name}`, import.meta.url));
+  const archive = await unzip(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength));
+  assert.ok(archive.has('xl/workbook.xml'));
+  assert.ok(archive.has('xl/worksheets/sheet1.xml'));
+  console.log(`${name}: ZIP extraction passed`);
+}
+await assert.rejects(() => unzip(new ArrayBuffer(10)));
+console.log('Validation boundaries and malformed-file checks passed.');

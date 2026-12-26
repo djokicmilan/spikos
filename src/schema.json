@@ -1,0 +1,242 @@
+[
+  {
+    "key": "A",
+    "label": "Evidencioni broj"
+  },
+  {
+    "key": "B",
+    "label": "Naziv pravnog lica FirmaF"
+  },
+  {
+    "key": "C",
+    "label": "PIB 1111F"
+  },
+  {
+    "key": "D",
+    "label": "Matični broj 5555F"
+  },
+  {
+    "key": "E",
+    "label": "Delatnost"
+  },
+  {
+    "key": "F",
+    "label": "Adresa Ulica i kbF"
+  },
+  {
+    "key": "G",
+    "label": "Mesto MestoF"
+  },
+  {
+    "key": "H",
+    "label": "Kontakt_telefon"
+  },
+  {
+    "key": "I",
+    "label": "Elektronska adresa (e-mail) MailF"
+  },
+  {
+    "key": "J",
+    "label": "Prezime (ovlašćenog lica) Ovl.liceF"
+  },
+  {
+    "key": "K",
+    "label": "Ime (ovlašćenog lica) Ovl.liceF"
+  },
+  {
+    "key": "L",
+    "label": "JMBG ovlašćenog lica Jmbgovl.licaF"
+  },
+  {
+    "key": "M",
+    "label": "Mesto prebivališta ovlašćenog lica MestoolF"
+  },
+  {
+    "key": "N",
+    "label": "Prezime (lica za kontakt)"
+  },
+  {
+    "key": "O",
+    "label": "Ime (lica za kontakt)"
+  },
+  {
+    "key": "P",
+    "label": "Dan"
+  },
+  {
+    "key": "Q",
+    "label": "Mesec"
+  },
+  {
+    "key": "R",
+    "label": "Datum donošenja pravilnika o zaštiti podataka DatumdpF"
+  },
+  {
+    "key": "S",
+    "label": "Dan"
+  },
+  {
+    "key": "T",
+    "label": "Mesec"
+  },
+  {
+    "key": "U",
+    "label": "Datum Aneksa ugovora DatumugF"
+  },
+  {
+    "key": "V",
+    "label": "Broj zaposlenih BrzapF"
+  },
+  {
+    "key": "W",
+    "label": "Nadležni sud za ugovore SudF"
+  },
+  {
+    "key": "X",
+    "label": "Ima lice za zaštitu podataka"
+  },
+  {
+    "key": "Y",
+    "label": "Prezime (Lica za zaštitu podataka) LiceL"
+  },
+  {
+    "key": "Z",
+    "label": "Ime                          (Lica za zaštitu podataka)             LiceL"
+  },
+  {
+    "key": "AA",
+    "label": "Radno mesto Lica za zaštitu podataka RmL"
+  },
+  {
+    "key": "AB",
+    "label": "Adresa Lica za zaštitu podataka Ulica i kbL"
+  },
+  {
+    "key": "AC",
+    "label": "Mesto prebivališta Lica za zaštitu podataka MestoL"
+  },
+  {
+    "key": "AD",
+    "label": "Telefon lica za zaštitu podataka TelL"
+  },
+  {
+    "key": "AE",
+    "label": "Mail lica za zaštitu podataka MailL"
+  },
+  {
+    "key": "AF",
+    "label": "Broj ugovora sa licem za zaštitu podataka UgovorL"
+  },
+  {
+    "key": "AG",
+    "label": "Dan"
+  },
+  {
+    "key": "AH",
+    "label": "Mesec"
+  },
+  {
+    "key": "AI",
+    "label": "Datum zaključenja ugovora-Donošenje  odluke DatumL"
+  },
+  {
+    "key": "AJ",
+    "label": "Procenat od minimalne zarade ProcL"
+  },
+  {
+    "key": "AK",
+    "label": "Datum obaveštavanja Poverenika DatumPL"
+  },
+  {
+    "key": "AL",
+    "label": "Da li ima posebnog OBRAĐIVAČA"
+  },
+  {
+    "key": "AM",
+    "label": "Šta posebni obrađivač obrađuje"
+  },
+  {
+    "key": "AN",
+    "label": "Naziv (obrađivača) FirmeE"
+  },
+  {
+    "key": "AO",
+    "label": "Sedište (obrađivača) MestoE"
+  },
+  {
+    "key": "AP",
+    "label": "Adresa (obrađivača) Ulica i kbE"
+  },
+  {
+    "key": "AQ",
+    "label": "PIB (obrađivača) 1111E"
+  },
+  {
+    "key": "AR",
+    "label": "Matični broj (obrađivača) 5555E"
+  },
+  {
+    "key": "AS",
+    "label": "Prezime ovlašćenog lica (obrađivača) Ovl.liceE"
+  },
+  {
+    "key": "AT",
+    "label": "Ime ovlašćenog lica (obrađivača) Ovl.liceE"
+  },
+  {
+    "key": "AU",
+    "label": "JMBG ovlašćenog lica (obrađivača) JmbgolE"
+  },
+  {
+    "key": "AV",
+    "label": "Datum početka izrade projekta DatumdpF"
+  },
+  {
+    "key": "AW",
+    "label": "Datum kontrolne liste pre usklađivanja DatpreF"
+  },
+  {
+    "key": "AX",
+    "label": "Datum kontrolne liste posle usklađivanja DatposF"
+  },
+  {
+    "key": "AY",
+    "label": "Datum izrade  izrade sadržaja evidencije DatumF"
+  },
+  {
+    "key": "AZ",
+    "label": "Elektronski potpis stoji kod Obrađivača"
+  },
+  {
+    "key": "BA",
+    "label": "Da li firma ima sajt"
+  },
+  {
+    "key": "BB",
+    "label": "Da li je na sajtu postavljen pravilnik za zaštitu podataka"
+  },
+  {
+    "key": "BC",
+    "label": "Da li firma ima video nadzor"
+  },
+  {
+    "key": "BD",
+    "label": "Koliko se snimnjeni podaci čuvaju"
+  },
+  {
+    "key": "BF",
+    "label": "SCENARIO BROJ"
+  },
+  {
+    "key": "BG",
+    "label": "Datum završetka projekta"
+  },
+  {
+    "key": "BH",
+    "label": "Primopredaja projekta"
+  },
+  {
+    "key": "BI",
+    "label": "Napomena"
+  }
+]
